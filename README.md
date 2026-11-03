@@ -2,7 +2,7 @@
 
 💡 Interested in **AI Systems, Full Stack Development, and Applied Machine Learning**  
 🚀 Exploring the latest **Generative AI tools, frameworks, and workflows**, and building **production-ready AI applications**  
-🛠️ I enjoy building **real-world, production-oriented projects** combining AI + backend + frontend
+🛠️ I enjoy building **real-world, production-oriented projects** combining AI + backend + frontend 
 
 ---
 
