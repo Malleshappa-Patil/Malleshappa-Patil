@@ -16,7 +16,7 @@
 ## 🧠 Skills & Technologies
 
 ### 💻 Programming Languages
-- **Python**, **SQL**
+- **Python**, **PySpark**, **SQL**
 
 ### 🌐 Full Stack Development
 - **MERN Stack** (MongoDB, Express.js, React.js, Node.js)
