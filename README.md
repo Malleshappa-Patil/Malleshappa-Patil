@@ -4,7 +4,7 @@
 🚀 Exploring the latest **Generative AI tools, frameworks, and workflows**, and building **production-ready AI applications**  
 🛠️ I enjoy building **real-world, production-oriented projects** combining AI + backend + frontend 
 
----
+--- 
 
 ## 🔗 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malleshappa-d-patil-60719227a/)
